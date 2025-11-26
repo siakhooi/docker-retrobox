@@ -25,6 +25,14 @@ docker run --rm -it --name retrobox-win32 -p 6080:6080 \
 
 ```
 - go to browser, navigate to `http://localhost:6080`
+## retrobox-dos:latest
+
+- go to folder that contains win32 program, run:
+```
+docker run --rm -it --name retrobox-dos -p 6080:6080 \
+    -v "$(pwd)":/retrobox:rw \
+    "siakhooi/retrobox-dos:latest"
+```
 
 ## URL
 - https://hub.docker.com/r/siakhooi/retrobox-win32
